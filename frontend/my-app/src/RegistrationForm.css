@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #89f7fe, #66a6ff);
+}
+
+/* Glassmorphism Form */
+.glass-form {
+  width: 350px;
+  padding: 30px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.8s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.glass-form h2 {
+  text-align: center;
+  color: #1a202c;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #2d3748;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.glass-form input,
+.glass-form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.85);
+  transition: 0.3s;
+}
+
+.glass-form input:focus,
+.glass-form select:focus {
+  box-shadow: 0 0 0 2px #66a6ff;
+  transform: scale(1.02);
+}
+
+/* Button */
+.glass-form button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  transition: 0.4s;
+}
+
+.glass-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
